@@ -1,12 +1,12 @@
 # Book Bae
 
-Book Bae is a custom search engine and book management application developed using Django and integrated with the Google Play Books API. It allows users to search for books, create personalized bookshelves, and manage their reading lists.
+Book Bae is a custom search engine and book management application developed using Django and integrated with the Google Play Books API. It allows users to search for books, keep a personal bookshelf, and manage their reading list.
 
 ## Features
 
 - **Custom Search**: Utilizes the Google Play Books API to provide comprehensive book lookup and detailed information.
 - **User Registration**: Allows users to create accounts and securely manage their book collections.
-- **Personalized Bookshelves**: Enables users to create personalized bookshelves to organize their books based on preferences, genres, or reading status.
+- **Personal Bookshelf**: Signed-in users can add books to their own shelf and remove them.
 - **Seamless Accessibility**: The application is deployed on Microsoft Azure, providing users with seamless accessibility anytime, anywhere.
 
 ## Demo
@@ -39,7 +39,7 @@ To run Book Bae locally, follow these steps:
 
 ## Contributing
 
-Contributions are welcome! If you would like to contribute to Book Bae, please follow the guidelines outlined in [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are welcome! If you would like to contribute to Book Bae, please open an issue or a pull request.
 
 ## License
 
